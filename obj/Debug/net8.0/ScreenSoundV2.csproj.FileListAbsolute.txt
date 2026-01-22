@@ -1,0 +1,14 @@
+/home/coelho/dotnet/ScreenSoundV2/bin/Debug/net8.0/ScreenSoundV2
+/home/coelho/dotnet/ScreenSoundV2/bin/Debug/net8.0/ScreenSoundV2.deps.json
+/home/coelho/dotnet/ScreenSoundV2/bin/Debug/net8.0/ScreenSoundV2.runtimeconfig.json
+/home/coelho/dotnet/ScreenSoundV2/bin/Debug/net8.0/ScreenSoundV2.dll
+/home/coelho/dotnet/ScreenSoundV2/bin/Debug/net8.0/ScreenSoundV2.pdb
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.GeneratedMSBuildEditorConfig.editorconfig
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.AssemblyInfoInputs.cache
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.AssemblyInfo.cs
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.csproj.CoreCompileInputs.cache
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.dll
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/refint/ScreenSoundV2.dll
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.pdb
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ScreenSoundV2.genruntimeconfig.cache
+/home/coelho/dotnet/ScreenSoundV2/obj/Debug/net8.0/ref/ScreenSoundV2.dll

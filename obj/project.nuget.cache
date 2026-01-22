@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "cd4byZDqybQ=",
+  "success": true,
+  "projectFilePath": "/home/coelho/dotnet/ScreenSoundV3/ScreenSoundV3.csproj",
+  "expectedPackageFiles": [
+    "/home/coelho/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/home/coelho/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.3/microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "/home/coelho/.nuget/packages/openai/2.6.0/openai.2.6.0.nupkg.sha512",
+    "/home/coelho/.nuget/packages/system.clientmodel/1.7.0/system.clientmodel.1.7.0.nupkg.sha512",
+    "/home/coelho/.nuget/packages/system.memory.data/8.0.1/system.memory.data.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
